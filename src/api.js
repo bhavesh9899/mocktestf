@@ -1,4 +1,4 @@
-const API_BASE = "http://localhost:5000/api"; // later replace with your hosted backend URL
+const API_BASE = "https://mocktestb.onrender.com/api"; // later replace with your hosted backend URL
 
 // Fetch questions, optionally filtered by subject
 export async function fetchQuestions(subject) {
@@ -25,4 +25,5 @@ export async function submitAttempt(data) {
     }
     return res.json();
 }
+
 
