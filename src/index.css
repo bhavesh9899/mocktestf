@@ -1,0 +1,7 @@
+/* make palette scrollable on small screens */
+@media (max-width: 767px) {
+    .card .d-flex.flex-wrap {
+        max-height: 200px;
+        overflow-y: auto;
+    }
+}
