@@ -20,7 +20,7 @@ export default function App() {
       try {
         const data = await fetchQuestions(subject); // <-- API call
         const shuffled = data.sort(() => Math.random() - 0.5);
-        const limited = numQuestionsFromStart ? shuffled.slice(0, numQuestionsFromStart) : shuffled;
+        const limited = numQuestionsFromStart ? data.slice(0, numQuestionsFromStart) : data;
         const normalized = limited.map(q => ({ ...q, correctIndex: Number(q.correctIndex), marks: Number(q.marks) || 1 }));
         setQuestions(normalized);
         setState(initial(normalized));
