@@ -18,8 +18,7 @@ export default function App() {
   useEffect(() => {
     async function loadData() {
       try {
-        const data = await fetchQuestions(subject); // <-- API call
-        const shuffled = data.sort(() => Math.random() - 0.5);
+        const data = await fetchQuestions(subject);
         const limited = numQuestionsFromStart ? data.slice(0, numQuestionsFromStart) : data;
         const normalized = limited.map(q => ({ ...q, correctIndex: Number(q.correctIndex), marks: Number(q.marks) || 1 }));
         setQuestions(normalized);
